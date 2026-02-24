@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keep Notes Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== LANDING PAGE ========== -->
+<section id="landing">
+    <div class="hero">
+        <h1>Keep Notes Pro </h1>
+       <br> <br> Organize your life smarter🚀 <br/> <br/>
+            هذا المشروع يعمل على تنظيم حياتك اليومية من حيث الوجبات مواعيد الافطار و الغداء و العشاء وسيساعدك في تنظيم حياتك الدينية من حيث الصلاة و الصيام و العبادة
+<br><br>
+            This project works to organize your daily life in terms of meals, including breakfast, lunch, and dinner times. It will also help you organize your religious life in terms of prayer, fasting, and worship.
+<br><br>
+        このプロジェクトは、朝食・昼食・夕食の時間など、日常生活の食事を整理することを目的としています。また、礼拝、断食、祈りなどの宗教生活を整える手助けもします。
+
+     <br><br>
+            Este proyecto trabaja para organizar tu vida diaria en cuanto a las comidas, incluyendo los horarios del desayuno, el almuerzo y la cena. También te ayudará a organizar tu vida religiosa en cuanto a la oración, el ayuno y la adoración.
+        </p> 
+
+        <button id="startBtn">Start Now</button>
+    </div>
+</section>
+
+<!-- ========== DASHBOARD ========== -->
+<section id="dashboard" class="hidden">
+
+    <nav>
+        <h2>Keep Notes</h2>
+        <div>
+            <button data-section="notes">Notes</button>
+            <button data-section="todo">To Do</button>
+            <button data-section="images">Images</button>
+            <button id="reviewsBtn">Reviews</button>
+            <button id="darkToggle">🌙</button>
+        </div>
+    </nav>
+
+    <!-- Notes Section -->
+    <div id="notes" class="section">
+        <h2>📝 Notes</h2>
+        <textarea id="noteInput"></textarea>
+        <button id="addNoteBtn">Add Note</button>
+        <ol id="notesList"></ol>
+    </div>
+
+    <!-- Todo Section -->
+    <div id="todo" class="section hidden">
+        <h2>✅ To Do List</h2>
+        <input id="todoInput" placeholder="Enter task">
+        <button id="addTaskBtn">Add Task</button>
+        <ul id="todoList"></ul>
+    </div>
+
+    <!-- Images Section -->
+    <div id="images" class="section hidden">
+        <h2>🖼 Images</h2>
+        <input type="file" id="imageInput">
+        <div id="gallery"></div>
+    </div>
+
+    <!-- Reviews Section -->
+    <div id="reviews" class="section hidden">
+        <h2>⭐ Customer Reviews</h2>
+        <div id="reviewsContainer"></div>
+    </div>
+
+</section>
+
+<script src="indx.js"></script>
+</body>
+</html>
